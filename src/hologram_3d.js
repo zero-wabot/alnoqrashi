@@ -153,7 +153,7 @@ export class Hologram3D {
         uTime: { value: 0 },
         uGlitch: { value: 0 },
         uSpeak: { value: 0 },
-        uOpacity: { value: 0.9 },
+        uOpacity: { value: 0.62 },
         uHasScan: { value: scan ? 1 : 0 },
         uColor: { value: new THREE.Color(MOODS.idle) },
         uAccent: { value: new THREE.Color(0xff2bd6) },
@@ -410,7 +410,7 @@ export class Hologram3D {
   _setupComposer() {
     this.composer = new EffectComposer(this.renderer);
     this.composer.addPass(new RenderPass(this.scene, this.camera));
-    this.bloom = new UnrealBloomPass(new THREE.Vector2(256, 256), 0.85, 0.65, 0.12);
+    this.bloom = new UnrealBloomPass(new THREE.Vector2(256, 256), 0.55, 0.5, 0.25);
     this.composer.addPass(this.bloom);
     this.composer.addPass(new OutputPass());
   }
